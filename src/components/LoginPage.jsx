@@ -10,7 +10,7 @@ const LoginPage = () => {
 
     const handleLogin = (e) => {
         e.preventDefault();
-        if (userId === 'Lead' && password === 'NEC2025') {
+        if (userId === 'Lead' && password === 'NEC2026') {
             localStorage.setItem('nec_auth', 'true');
             navigate('/dashboard');
         } else {
