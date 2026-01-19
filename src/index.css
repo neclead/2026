@@ -670,4 +670,33 @@ h4,
   .pay-btn-large {
     width: 100%;
   }
+
+  /* Prize Section Mobile Fix */
+  .prize-item {
+    padding: 1rem;
+    align-items: center;
+    /* Keep centered vertically */
+  }
+
+  .prize-item .place {
+    font-size: 0.85rem;
+    margin-left: 0.75rem;
+  }
+
+  .prize-item .amount {
+    font-size: 1.5rem;
+    /* Slightly smaller */
+  }
+
+  .prize-item.first .amount {
+    font-size: 1.75rem;
+  }
+
+  .prize-item.second .amount {
+    font-size: 1.5rem;
+  }
+
+  .prize-item.third .amount {
+    font-size: 1.25rem;
+  }
 }

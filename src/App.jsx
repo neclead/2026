@@ -6,7 +6,7 @@ import AboutSection from './components/AboutSection';
 import RegistrationForm from './components/RegistrationForm';
 import LoginPage from './components/LoginPage';
 import ResponseDashboard from './components/ResponseDashboard';
-import LeadLogo from './assets/Logo.png';
+import Footer from './components/Footer';
 
 const LandingPage = () => {
   return (
@@ -15,26 +15,7 @@ const LandingPage = () => {
       <Hero />
       <AboutSection />
       <RegistrationForm />
-      <footer style={{
-        marginTop: '0',
-        background: '#0F172A',
-        padding: '2rem 1rem',
-        textAlign: 'center',
-        color: '#94A3B8',
-        fontSize: '0.9rem'
-      }}>
-        <div style={{ maxWidth: '1200px', margin: '0 auto', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '1rem' }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-            <img src={LeadLogo} alt="LEAD" style={{ height: '30px', opacity: 0.8 }} />
-            <span>&copy; 2026 LEAD College of Management. All rights reserved.</span>
-          </div>
-          <div style={{ display: 'flex', gap: '1.5rem' }}>
-            <a href="#" style={{ color: '#E2E8F0', textDecoration: 'none' }}>Privacy Policy</a>
-            <a href="#" style={{ color: '#E2E8F0', textDecoration: 'none' }}>Terms of Service</a>
-            <a href="#" style={{ color: '#E2E8F0', textDecoration: 'none' }}>Contact Us</a>
-          </div>
-        </div>
-      </footer>
+      <Footer />
     </>
   );
 };
